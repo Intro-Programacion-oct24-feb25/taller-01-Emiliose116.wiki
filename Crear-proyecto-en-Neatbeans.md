@@ -19,3 +19,11 @@ En la parte superior izquierda nos ubicamos donde dice "File" y damos click en l
 
 4. 
 
+![image](https://github.com/user-attachments/assets/3d616866-356f-4aa8-ad3c-c1fe198d2376)
+
+5.
+![image](https://github.com/user-attachments/assets/7e134bb9-a14e-444a-ab93-7ea53014fda7)
+
+
+
+
