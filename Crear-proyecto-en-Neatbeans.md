@@ -2,8 +2,20 @@
 
 Los pasos para crear un proyecto en **Neatbeans** es el siguiente:
 
-## 1. Uno
+## 1. Abrir la aplicación
 
-## 2. Dos
+Debemos abrir la aplicación de Neatbeans en nuestro computador y esperar a que cargue.
+
+![image](https://github.com/user-attachments/assets/452d3148-388a-44c3-ab6c-00cb6bc99956)
+
+## 2. New project
+En la parte superior izquierda nos ubicamos donde dice "File" y damos click en la opción "New project"
  
-## 3. Tres
+![image](https://github.com/user-attachments/assets/ecb43e88-2e21-4bc9-9bb9-6e772fb3d63d)
+
+## 3. 
+
+![image](https://github.com/user-attachments/assets/6feb2a3d-f3a2-45ba-a48a-f44cd85bce09)
+
+4. 
+
