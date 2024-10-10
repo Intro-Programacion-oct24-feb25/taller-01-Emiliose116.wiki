@@ -23,7 +23,9 @@ En la parte superior colocar el nombre del proyecto
 
 ![image](https://github.com/user-attachments/assets/3d616866-356f-4aa8-ad3c-c1fe198d2376)
 
-5.
+## 5. Finish
+Una vez hecho le damos en finish
+
 ![image](https://github.com/user-attachments/assets/7e134bb9-a14e-444a-ab93-7ea53014fda7)
 
 
