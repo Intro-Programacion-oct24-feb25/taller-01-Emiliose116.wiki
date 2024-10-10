@@ -28,6 +28,22 @@ Una vez hecho le damos en finish
 
 ![image](https://github.com/user-attachments/assets/7e134bb9-a14e-444a-ab93-7ea53014fda7)
 
+## 6. Insertar codigo
+Digitar el codigo que se desea
+
+![image](https://github.com/user-attachments/assets/c1159e3d-00f7-4d74-a00a-70d7f1b5f8cd)
+
+## 7. Run
+Darle al boton verde de arriba para que se active
+
+![image](https://github.com/user-attachments/assets/e132658a-8cca-4477-900e-cef5a6d54297)
+
+## 8. Listo
+Se ha completado exitosamente
+
+![image](https://github.com/user-attachments/assets/fc71ffb8-76b3-42ad-80b9-5942d6ad5d57)
+
+
 
 
 
