@@ -18,7 +18,8 @@ Nos va a salir un cuadro, es muy importante que esté seleccionada la sección q
 
 ![image](https://github.com/user-attachments/assets/6feb2a3d-f3a2-45ba-a48a-f44cd85bce09)
 
-4.  
+## 4. Nombre
+En la parte superior colocar el nombre del proyecto 
 
 ![image](https://github.com/user-attachments/assets/3d616866-356f-4aa8-ad3c-c1fe198d2376)
 
