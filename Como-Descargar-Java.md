@@ -17,3 +17,10 @@ Luego nos va a salir el recuadro de la ubicación de la instalación y le damos 
 
 ![image](https://github.com/user-attachments/assets/b1e96c20-c36a-4bfc-8f43-a24c8b674d2c)
 
+## 4. Listo
+
+Nos toca esperar unos segundos y listo
+
+![image](https://github.com/user-attachments/assets/1d6e5d89-06bd-4e66-9463-7aa0fd229a69)
+
+
