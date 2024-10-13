@@ -7,11 +7,6 @@ Ingresamos a https://www.python.org/downloads/ y damos descargar en la opción q
 
 ## 2. Ejecutar
 
-Es importante darle seleccionar "add phyton.exe to PATH"
+Es importante darle seleccionar "add phyton.exe to PATH" y de ahi damos click en "Install Now"
 
 ![image](https://github.com/user-attachments/assets/fda28f94-b54b-4466-abde-f01685492cb7)
-
-## 3.
-## 4.
-## 5.
-## 6.
