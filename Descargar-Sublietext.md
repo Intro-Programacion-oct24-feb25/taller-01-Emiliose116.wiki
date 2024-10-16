@@ -19,5 +19,6 @@ Y le damos la opción "Install"
 
 ## 5. Listo
 Le damos click en "finish"
+
 ![image](https://github.com/user-attachments/assets/ac011d54-b068-41fd-8565-e770ec9ef919)
 
